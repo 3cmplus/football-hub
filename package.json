@@ -1,0 +1,14 @@
+{
+  "name": "football-hub",
+  "version": "1.0.0",
+  "description": "나의 축구 정보 허브",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0"
+  }
+}
